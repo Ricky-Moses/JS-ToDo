@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      table th,
+      table td {
+        padding: 10px;
+        text-align: start;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="lg:h-dvh p-1 grid lg:grid-cols-2 gap-2">
+      <!-- Form -->
+      <section id="formSection" class="grid place-items-center">
+        <form class="xl:w-3/5 h-fit bg-blue-100 rounded-2xl shadow-2xl p-2">
+          <table class="w-full">
+            <tbody>
+              <tr>
+                <th class="">Roll No:</th>
+                <td class="p-1">
+                  <input
+                    type="tel"
+                    name="roll-no"
+                    placeholder="Enter a roll no"
+                    class="h-8 bg-white w-full px-2 rounded-md"
+                    pattern="[0-9]{6}"
+                    maxlength="6"
+                    minlength="6"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <th class="">Student Name:</th>
+                <td class="p-1">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Enter a name"
+                    class="h-8 bg-white w-full px-2 rounded-md"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <th class="">Father's Name:</th>
+                <td class="p-1">
+                  <input
+                    type="text"
+                    name="father-name"
+                    placeholder="Enter a Father's name"
+                    class="h-8 bg-white w-full px-2 rounded-md"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <th class="">DOB:</th>
+                <td class="p-1">
+                  <input
+                    type="date"
+                    name="father-name"
+                    placeholder="Date of birth"
+                    class="h-8 bg-white w-full px-2 rounded-md"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <th class="">Mobile:</th>
+                <td class="p-1">
+                  <input
+                    type="tel"
+                    name="age"
+                    placeholder="Enter a Mobile number"
+                    class="h-8 bg-white w-full px-2 rounded-md"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <th class="">Email ID:</th>
+                <td class="p-1">
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter a email"
+                    class="h-8 bg-white w-full px-2 rounded-md"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <th class="">Gender:</th>
+                <td class="p-1">
+                  <input type="radio" name="gender" id="male" value="Male" />
+                  <label for="male">Male</label>
+                  <input
+                    type="radio"
+                    name="gender"
+                    id="female"
+                    value="Female"
+                  />
+                  <label for="female">Female</label>
+                </td>
+              </tr>
+              <tr>
+                <th class="">Course:</th>
+                <td>
+                  <input
+                    type="checkbox"
+                    name="course"
+                    value="MERN Stack"
+                    id="mern"
+                  />
+                  <label for="mern">MERN Stack</label>
+                  <input
+                    type="checkbox"
+                    name="course"
+                    value="Java Stack"
+                    id="java"
+                  />
+                  <label for="java">Java Stack</label>
+                  <input
+                    type="checkbox"
+                    name="course"
+                    value="Python Stack"
+                    id="python"
+                  />
+                  <label for="python">Python Stack</label>
+                  <input
+                    type="checkbox"
+                    name="course"
+                    value="UI/UX"
+                    id="ui/ux"
+                  />
+                  <label for="ui/ux">UI/UX</label>
+                </td>
+              </tr>
+              <tr>
+                <th>City:</th>
+                <td>
+                  <input
+                    type="text"
+                    placeholder="Enter a city"
+                    name="city"
+                    class="h-8 bg-white w-full px-2 rounded-md"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <th>Address:</th>
+                <td>
+                  <textarea
+                    name="address"
+                    placeholder="Enter a address"
+                    class="min-h-8 max-h-13 h-10 bg-white w-full px-2 rounded-md"
+                  ></textarea>
+                </td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">
+                  <input
+                    type="submit"
+                    value="Submit"
+                    class="w-full h-8 rounded-md bg-blue-300 shadow-xl text-white hover:shadow-none cursor-pointer"
+                  />
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </form>
+      </section>
+      <!-- Form -->
+      <!-- List -->
+      <section id="listSection" class=" p-3">
+        <table class=" w-full">
+          <thead class="block">
+            <tr class="flex items-center justify-between">
+              <th>S.No</th>
+              <th>Name</th>
+              <th>Edit</th>
+              <th>Delete</th>
+            </tr>
+          </thead>
+          <tbody class="block  h-160 overflow-y-auto">
+            
+          </tbody>
+        </table>
+      </section>
+      <!-- List -->
+    </main>
+
+    <!-- Script JS -->
+    <script src="main.js"></script>
+  </body>
+</html>
